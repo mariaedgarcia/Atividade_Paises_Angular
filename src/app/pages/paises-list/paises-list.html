@@ -1,0 +1,18 @@
+<h1>Lista de Países</h1>
+
+<table>
+  <tr *ngFor="let pais of paises; index as i">
+
+    <td>{{pais?.nome?.abreviado}}</td>
+    <td>{{pais?.sigla}}</td>
+    <td>{{pais?.regiao?.nome}}</td>
+    <td>{{pais?.id?.M49}}</td>
+
+    <td>
+      <a [routerLink]="['/paises', i]">
+        Ver detalhes
+      </a>
+    </td>
+  </tr>
+
+</table>
